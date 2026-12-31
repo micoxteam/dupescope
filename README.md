@@ -10,7 +10,7 @@ your largest files and empty folders. It is a read-only report by default —
 it never deletes anything. When you are ready, `--quarantine` moves extra
 copies aside (originals stay put) so a mistake is one `mv` away from undone.
 
-Zero dependencies: pure Python 3.9+ standard library. Runs on Termux,
+Zero dependencies: pure Python 3.10+ standard library. Runs on Termux,
 Linux, macOS and Windows.
 
 [![CI](https://github.com/CoworkLab/dupescope/actions/workflows/ci.yml/badge.svg)](https://github.com/CoworkLab/dupescope/actions/workflows/ci.yml)
