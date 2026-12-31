@@ -13,15 +13,15 @@ copies aside (originals stay put) so a mistake is one `mv` away from undone.
 Zero dependencies: pure Python 3.10+ standard library. Runs on Termux,
 Linux, macOS and Windows.
 
-[![CI](https://github.com/CoworkLab/dupescope/actions/workflows/ci.yml/badge.svg)](https://github.com/CoworkLab/dupescope/actions/workflows/ci.yml)
+[![CI](https://github.com/micoxteam/dupescope/actions/workflows/ci.yml/badge.svg)](https://github.com/micoxteam/dupescope/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 ## Install
 
 ```bash
-pip install git+https://github.com/CoworkLab/dupescope.git
+pip install git+https://github.com/micoxteam/dupescope.git
 # or, from a clone:
-git clone https://github.com/CoworkLab/dupescope.git
+git clone https://github.com/micoxteam/dupescope.git
 cd dupescope
 pip install .
 ```
